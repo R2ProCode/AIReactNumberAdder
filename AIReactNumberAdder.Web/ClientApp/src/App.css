@@ -1,0 +1,161 @@
+body {
+    min-height: 100vh;
+    background: #f2f5fa;
+    color: #202b3d;
+    font-family: Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+.number-app {
+    max-width: 1120px;
+}
+
+.app-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-radius: 24px;
+    color: #fff;
+    background: linear-gradient(120deg, #152842 0%, #254d79 70%, #286879 100%);
+    box-shadow: 0 12px 30px #233e6224;
+}
+
+.hero-kicker {
+    margin-bottom: .6rem;
+    color: #a8d9ef;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.app-hero h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 750;
+    letter-spacing: -.045em;
+}
+
+.app-hero p {
+    margin: .5rem 0 0;
+    color: #d5e5f4;
+}
+
+.add-button {
+    flex-shrink: 0;
+    padding: .8rem 1.25rem;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    color: #193b60;
+    font-weight: 700;
+}
+
+.add-button:hover, .add-button:focus-visible {
+    background: #dceeff;
+    color: #193b60;
+}
+
+.number-panels {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.number-panels.has-selection {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.number-panel {
+    overflow: hidden;
+    border: 1px solid #dce3ec;
+    border-radius: 18px;
+    box-shadow: 0 5px 16px #263b5610;
+}
+
+.number-panel .card-body {
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-bottom: 1.4rem;
+}
+
+.panel-heading h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+
+.panel-heading p {
+    margin: .25rem 0 0;
+    color: #65748a;
+    font-size: .9rem;
+}
+
+.count-badge {
+    min-width: 2.2rem;
+    padding: .35rem .65rem;
+    border-radius: 999px;
+    background: #e5efff;
+    color: #24579b;
+    text-align: center;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.selected-panel .count-badge {
+    background: #dff4ed;
+    color: #19684f;
+}
+
+.number-panel thead th {
+    padding: .65rem .75rem;
+    border-bottom: 1px solid #dce3ec;
+    background: #f4f7fb;
+    color: #526177;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .035em;
+    text-transform: uppercase;
+}
+
+.number-panel td {
+    padding: .75rem;
+    border-color: #e8edf3;
+}
+
+.number-value {
+    font-size: 1.05rem;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+.number-panel .btn {
+    border-radius: 8px;
+    padding: .4rem .7rem;
+    font-weight: 600;
+}
+
+.empty-state {
+    height: 100px;
+    color: #65748a !important;
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    .number-panels.has-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .app-hero {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
